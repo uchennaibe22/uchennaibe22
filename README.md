@@ -4,7 +4,7 @@
 
 ---
 
-### 🙋🏾‍♂️ About Me
+### 👤 About Me
 I'm a Computer & Information Sciences graduate building a career in software and technology. As a former NCAA football student-athlete at Wagner College (Division I) and Shepherd University (Division II), I learned the discipline and resilience I bring to everything I build. I learn by doing, from computer vision pipelines to Flask web apps.
 
 ---
